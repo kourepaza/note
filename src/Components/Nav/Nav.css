@@ -1,0 +1,11 @@
+.Nav{
+    width: 100vw;
+    height: 20vh;
+    background-color: rgba(209, 159, 10, 0.803);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.Nav h1{
+    color: #fff;
+}
